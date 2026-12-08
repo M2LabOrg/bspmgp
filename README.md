@@ -1,12 +1,19 @@
 # bspmgp
 
+<p>
+  <a href="https://arxiv.org/abs/2612.11689"><img alt="arXiv 2612.11689" src="https://img.shields.io/badge/arXiv-2612.11689-b31b1b.svg"></a>
+  <a href="https://doi.org/10.5281/zenodo.24948044"><img alt="DOI 10.5281/zenodo.24948044" src="https://zenodo.org/badge/DOI/10.5281/zenodo.24948044.svg"></a>
+  <a href="LICENSE.md"><img alt="Licence: MIT" src="https://img.shields.io/badge/licence-MIT-blue.svg"></a>
+</p>
+
 R package for **Spatial-Block Bagged Predictive Posteriors (SB-BPP)**, an MCMC-free method for
 predictive uncertainty in nonstationary, non-Gaussian spatial fields.
 
 The package accompanies the paper
 
 > Mesquita, M. d. S. (2026). *Spatial-Block Bagged Predictive Posteriors for Non-Gaussian
-> Environmental Fields.* arXiv preprint.
+> Environmental Fields.* arXiv preprint arXiv:2612.11689 [stat.ME].
+> https://doi.org/10.48550/arXiv.2612.11689
 
 The name `bspmgp` comes from the method's earlier working name, Bagged Spatial-Partition
 Martingale Posteriors. The method in the paper is called SB-BPP.
@@ -63,7 +70,9 @@ snapshot of this package at version 0.4.0, the version used in the paper.
 
 ## Citation
 
-Please cite the paper and the package version you used. See `CITATION.cff`.
+Please cite the paper ([arXiv:2612.11689](https://arxiv.org/abs/2612.11689)) and the package
+version you used ([doi:10.5281/zenodo.24948044](https://doi.org/10.5281/zenodo.24948044)).
+See `CITATION.cff`, or run `citation("bspmgp")` in R.
 
 ## Licence
 
