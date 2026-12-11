@@ -4,6 +4,7 @@
   <a href="https://arxiv.org/abs/2612.11689"><img alt="arXiv 2612.11689" src="https://img.shields.io/badge/arXiv-2612.11689-b31b1b.svg"></a>
   <a href="https://doi.org/10.5281/zenodo.24948044"><img alt="DOI 10.5281/zenodo.24948044" src="https://zenodo.org/badge/DOI/10.5281/zenodo.24948044.svg"></a>
   <a href="LICENSE.md"><img alt="Licence: MIT" src="https://img.shields.io/badge/licence-MIT-blue.svg"></a>
+  <a href="https://www.kaggle.com/code/m2laborg/sb-bpp-prediction-intervals-for-spatial-fields"><img alt="Run it on Kaggle" src="https://img.shields.io/badge/Kaggle-Run%20it%20on%20Kaggle-20BEFF.svg"></a>
 </p>
 
 R package for **Spatial-Block Bagged Predictive Posteriors (SB-BPP)**, an MCMC-free method for
@@ -52,6 +53,12 @@ fit <- fit_bsp_mgp(coords, y, B = 20L, n_knots_1d = 2L, n_blocks_1d = 4L,
 pred <- predict_bsp_mgp(fit, cbind(c(0.25, 0.75), c(0.5, 0.5)), m_te = 4L)
 pred$mean
 ```
+
+## Run it on Kaggle
+
+A public notebook applies SB-BPP to a simulated non-Gaussian spatial field and measures the
+coverage of the prediction intervals on held-out data over 50 data sets:
+[Run it on Kaggle](https://www.kaggle.com/code/m2laborg/sb-bpp-prediction-intervals-for-spatial-fields).
 
 ## Tests
 
